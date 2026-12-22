@@ -1,0 +1,961 @@
+Journal of Vocational Behavior 153 (2024) 104026
+Available online 23 July 2024
+0001-8791/© 2024 Elsevier Inc. All rights are reserved, including those for text and data mining, AI training, and similar technologies.
+Showing authentic examples of academic and career trajectories 
+to influence college students’ career exploration☆ 
+Youjie Chen *, Ren´e F. Kizilcec 
+Department of Information Science, Cornell University, Ithaca, NY, USA   
+ARTICLE INFO  
+Keywords: 
+Career exploration 
+Information support 
+Academic choices 
+Information awareness 
+ABSTRACT  
+College students increasingly use digital information resources to help them make academic and 
+career decisions, but the effects of digital information tools on students’ career exploration out-
+comes are not well understood. We investigate the impact of an online tool that shows the full 
+sequence of course enrollments and the first career destination of recent graduates with matched 
+interests. We conducted a randomized controlled experiment with 234 undergraduate students at 
+a U.S. university to examine the tool’s impact on students’ career exploration outcomes, specif-
+ically their self-efficacy in academic planning for career exploration and behavioral intentions for 
+career exploration. We did not find clear evidence that the tool increased students’ self-efficacy 
+and behavioral intentions. However, our exploratory analysis shows that the tool benefited stu-
+dents who were at a later stage in their career decision-making process. We also found that 
+students’ awareness of official information sources from archival student records and awareness 
+of holistic information that combines academic and career decisions are important predictors of 
+self-efficacy and behavioral intentions. This study presents a nuanced view of the potential of 
+digital tools to enhance career exploration outcomes through information support. It has 
+important implications for institutional administrators to integrate existing digital resources with 
+traditional career services, creating a more comprehensive support system for students.   
+1. Introduction 
+Career exploration is instrumental for undergraduate students to make good career decisions. Through career exploration, students 
+reflect on their interests and goals, gather information about potential occupations, and learn to choose a future career path (Lent & 
+Brown, 2013; Stumpf et al., 1983). Career exploration can also enhance students’ career decision self-efficacy (Cheung & Arnold, 2014; 
+Cheung & Jin, 2016) and their readiness to make career decisions (Kleine et al., 2021). Additionally, through this process, students can 
+develop more coherent interests and career goals (Flum & Blustein, 2000; Savickas, 2002), as well as clearer career identities (Lucas & 
+Hunt, 2002; Praskova et al., 2015). 
+Career exploration is relevant to students not just upon graduation but also as they start their college program. Many students enter 
+college feeling uncertain about their future plans and need to actively explore them (Kwok, 2018; Super, 1955). In the early phase of 
+exploration, the immediate task of selecting courses for next-semester enrollment and declaring a major becomes the primary focus. 
+However, students often overlook how their initial academic decisions are consequential to the range of future career paths available to 
+☆ We have no known conflict of interest to disclose. 
+* Corresponding author at: Gates Hall 219, 107 Hoy Rd., Ithaca, NY 14853, USA. 
+E-mail address: yc2669@cornell.edu (Y. Chen).  
+Contents lists available at ScienceDirect 
+Journal of Vocational Behavior 
+journal homepage: www.elsevier.com/locate/jvb 
+https://doi.org/10.1016/j.jvb.2024.104026 
+Received 20 February 2024; Received in revised form 16 June 2024; Accepted 11 July 2024   
+\nJournal of Vocational Behavior 153 (2024) 104026
+2
+them (Chambliss & Takacs, 2014; Stevens et al., 2018). This lack of awareness highlights the essential need for academic planning to be 
+considered in parallel with career exploration. Career exploration and academic planning are intertwined processes that can support 
+each other to facilitate a smooth transition from college education to future careers. 
+Social Cognitive Career Theory (SCCT), one of the most widely used frameworks in the literature, underscores the importance of 
+contextual affordances to promote career exploration (Lent et al., 2000; Lent & Brown, 2019). Contextual affordances are environ-
+mental factors that can be experienced as supporting or hindering career outcomes. Past research has focused on one type of contextual 
+affordance: social support, such as parental support and counseling guidance (e.g., Cheung & Arnold, 2010; Garcia et al., 2015; 
+Restubog et al., 2010). Social support is a significant positive predictor of career exploration (Cheung & Arnold, 2010; Leal-Muniz & 
+Constantine, 2005), partly because it can help individuals obtain career-related information that they otherwise would not know about 
+(Leal-Muniz & Constantine, 2005). This suggests that information support, as a component of social support, may independently affect 
+career outcomes, but this idea has not been empirically tested in the prior literature (Gati & Kulcsar, 2021). Understanding the impact 
+of information support is increasingly important as digital tools can offer information separately from traditional social support 
+networks, such as parents, peers, and career counselors. Extensive information about academic options, skills, and careers can be found 
+online. The availability of information could make information support tools play a valuable role in career decision making, but it 
+could also lead to information overload and misinformation for job seekers. This dilemma presses the need for reliable, unbiased, and 
+representative information to support career exploration and to understand how different approaches to information provision may 
+afford better career exploration. 
+The current study focuses on information that is commonly provided through peer support, namely the decisions that previous 
+students have made. This kind of peer information is influential to students’ academic and career decisions (Canche et al., 2014; 
+Margolis, 2001; Pu et al., 2021), but students typically receive this information through word-of-mouth which limits the reliability and 
+representativeness of the information (Holland, 2011; Kazi & Akhlaq, 2017). To address this limitation, this study evaluates an in-
+formation support tool that leverages official registrar data on archival student course enrollments and post-graduation career des-
+tinations collected across campus. The tool provides students access to de-identified information on past students’ academic and career 
+decisions that is more reliable and representative. However, this kind of information support also raises questions about how infor-
+mation should be presented to students to optimally support their career decisions. In this study, through a randomized controlled 
+experiment, we examine how this information support tool impacts students’ career exploration outcomes (RQ1), and how students’ 
+awareness of different information sources is associated with career exploration (RQ2). 
+1.1. Perspectives on career decision making 
+The literature on career decision-making distinguishes two theoretical perspectives: the content-based perspective and the process- 
+based perspective (Hood & Johnson, 1991). The content-based perspective is primarily concerned with the outcome of career de-
+cisions, especially optimizing the person-environment (P-E) fit (e.g., Holland, 1997). This P-E fit is optimized by assessing an in-
+dividual’s traits and aligning them with the characteristics of potential work environments. In contrast to the content-based 
+perspective, the process-based perspective focuses on the decision-making process itself as the outcome of interest (e.g., Gelatt, 1962; 
+Katz, 1966). This process encompasses the sequential stages of collecting information, engaging in self-discovery, and evaluating 
+options to make a good career choice (Gati et al., 2019). 
+The content-based perspective has received significant attention in the literature. It encouraged research on personality and ability 
+assessments and promoted the development of tools to help students and workers find a good career match (e.g., Armstrong & 
+Anthoney, 2009; Deng et al., 2007; Lounsbury et al., 2008). However, given its focus on finding the right career match at a given point 
+in time, it does not attend to the dynamic and continuous processes involved in career decision making. The process-based perspective 
+has received growing attention for its relevance to the modern job market characterized by frequent career transitions and transferable 
+skill sets (Germeijs & Verschueren, 2007; Phillips & Jome, 2005). It offers a framework for understanding how individuals navigate 
+their career choices and what guidance could assist them at different stages of the process (Gati, 2013; Gati & Asher, 2001). 
+In this research, we adopt the process-based perspective as our guiding theoretical framework because it better accounts for the 
+influential role of information in career decision making. The process-based perspective recognizes two informational antecedents that 
+affect the career decision process: the lack (or provision) of information and the use of information (Gati & Kulcsar, 2021). The lack of 
+information is further categorized into three types: internal information about the self, external information about the world of work, 
+and information about the process of career decision making (Gati & Kulcsar, 2021). In our study, we developed an information 
+support tool that gives students access to official information on how students in the past made academic and career decisions. This 
+tool therefore provides them with access to external information about the world of work. When students review the choices made by 
+others, they gain information about potential choices they could make for themselves. Additionally, this tool may indirectly provide 
+them with internal information about the self. When students observe the choices of others and the career consequences of those 
+choices, it may cause them to reflect on their own preferences. Overall, we expect our information support tool to have a positive 
+influence on students’ career decision-making process. 
+1.2. The role of information support in career exploration outcomes 
+Building on the process-based perspective of career decision making, this study focuses on the role of information support in 
+facilitating career exploration. Career exploration, as broadly defined by Zikic and Klehe (2006, p. 393), is “the gathering of infor-
+mation relevant to the progress of one’s career”. This definition of career exploration clearly aligns with the process-based perspective. 
+Y. Chen and R.F. Kizilcec                                                                                                                                                                                            
+\nJournal of Vocational Behavior 153 (2024) 104026
+3
+Indeed, career exploration is not only a prerequisite for matching individual preferences to suitable jobs, but also an adaptive 
+mechanism that helps individuals manage frequent changes in modern working environments (Blustein, 1997; Hirschi, 2009; Zikic & 
+Hall, 2009). However, few studies have empirically examined the effect of informational antecedents on career exploration from a 
+process-based perspective (Jiang et al., 2019; Kulcs´ar et al., 2020). 
+In this study, we investigate the effect of information support on two specific career exploration outcomes: self-efficacy in academic 
+planning for career exploration and behavioral intentions for career exploration. Career self-efficacy is one of the most essential and 
+densely studied outcomes in the career literature. In the Social Cognitive Career Theory (SCCT; Lent et al., 1994, 1996; Lent et al., 
+2008), self-efficacy plays a central role in the dynamics of various internal and external career development factors. Hackett and Betz 
+(1981) proposed a distinction of two unique kinds of career self-efficacy that is similar to the two distinct perspectives of career 
+decision making. The content domain of career self-efficacy refers to self-efficacy in specific career fields, and the process domain of self- 
+efficacy refers to self-efficacy in using necessary strategies to perform career decision activities. In our research, we focus on the process 
+domain of self-efficacy, and specifically on the self-efficacy in academic planning for career exploration (i.e., how students plan their 
+academic choices to support their exploration of career options). 
+Several studies have demonstrated a strong association between general career decision self-efficacy and peer support (Choi et al., 
+2012; Kleine et al., 2021; Wang et al., 2023). In our research context, sharing peers’ academic and career choices can reveal how past 
+students successfully navigated their paths. This visibility may give students a sense of peer support, and thus raise their self-efficacy in 
+academic planning for career exploration. Additionally, this information can increase students’ understanding of the career conse-
+quences of specific academic decisions, which can help them explore potential careers more confidently. Therefore, we hypothesize 
+that the information support tool will increase students’ self-efficacy in academic planning for career exploration (H1). Relatedly, past 
+research shows that high self-efficacy in career decisions significantly predicts intentions for career exploration (Ochs & Roessler, 
+2004) and other proactive career behaviors (Hirschi et al., 2013). Therefore, we also hypothesize that the information support tool will 
+increase students’ behavioral intentions for career exploration (H2). 
+The process-based perspective also recognizes that individuals engage with information in varied ways at different stages in the 
+career decision-making process. Considering the complexity and volume of information involved in career decision making, Gati and 
+Asher (2001) proposed the PIC (Prescreening, In-depth exploration, and Choice) model that organizes the process of information 
+gathering and processing for career decisions into three stages. In the prescreening stage, an individual narrows down a list of 
+promising careers for the next stage based on their personal preferences. In the in-depth exploration stage, the individual redirects their 
+attention to getting comprehensive information about the narrowed list of promising career alternatives. Finally, in the choice stage, 
+the individual chooses the most suitable career by considering trade-offs between desirable and undesirable features of career al-
+ternatives. We employ the PIC model to identify students’ career decision stages and use it as a moderator to investigate how infor-
+mation support may affect career exploration outcomes differently across these stages. 
+To adapt the PIC model to our study context, we added an initial stage before the prescreening stage, which we refer to as “broad 
+exploration.” At this stage, individuals broadly explore to develop an expansive list of potential careers. Expanding the breadth of 
+options is a common step identified in general decision-making processes. Individuals face trade-offs between exploring broadly and 
+exploring in-depth during information searches in constrained settings (Moreno-Bote et al., 2020). For the subsequent career decision 
+stages, we refer to each stage in line with our study context as “narrowing down”, “close comparison”, and “decided.” Using this 
+adapted version of the PIC model, we speculate that an information support tool may be most beneficial to students in earlier career 
+decision stages (i.e., broad exploration and narrowing down). The information support tool systematically provides students with a 
+variety of information on potential career options and the corresponding academic pathways based on their interests. Such access 
+enables students to discover new career possibilities and expand their list of potential careers. By integrating career information with 
+academic plans, students can evaluate their preparedness for a career’s academic prerequisites. This may help students narrow down 
+their list of career options to align with their current academic standing. In contrast, we expect the information support tool to be less 
+beneficial to students in later career decision stages, because their focus shifts to introspection about their preferences, abilities, and 
+personalities (Gati & Kulcsar, 2021). They may also seek more contextual information about the career options, such as financial 
+implications and advancement opportunities, which falls beyond what the information support tool provides. 
+1.3. Information awareness in career decision making 
+Students’ information awareness about potential career options is a critical antecedent for their career exploration. From a process- 
+based perspective, students who are aware of more and different types of options are likely to make better career decisions (Gati & 
+Kulcsar, 2021). The concept of awareness has been formally studied in the general decision-making literature, which proposes a funnel 
+model of choice (Chaturapruek et al., 2021; Hoban & Bucklin, 2015; Oscarsson & Rosema, 2019; Stankevich, 2017). The model 
+characterizes choice alternatives into three sequential sets that reduce in size: the awareness set, the consideration set, and the choice 
+set. A person starts their choice process not with the set of all alternatives available (often referred to as the universal set), but with the 
+set of alternatives that they are aware of (Nedungadi, 1990). Then they reduce the awareness set to the consideration set by evaluating 
+the suitability of potential career options (Gigerenzer & Goldstein, 2011). Finally, the person narrows the consideration set down to a 
+small set of final choices. 
+Technology as a medium for accessing information is likely to influence the awareness set, both in terms of the overall options and 
+the types of options that are available. For example, in the context of online dating, dating applications can shape someone’s awareness 
+set by offering features that allow filtering of potential matches (e.g., by age or gender) (Bruch et al., 2016). Filters reduce the selection 
+of profiles that are presented, which effectively reduces the awareness set of possible mates. Similarly, in educational settings, course 
+Y. Chen and R.F. Kizilcec                                                                                                                                                                                            
+\nJournal of Vocational Behavior 153 (2024) 104026
+4
+search and recommendation systems play a pivotal role in shaping a student’s awareness of available courses to enroll in (Chatur-
+apruek et al., 2021). These systems use search algorithms to tailor the display of courses based on students’ expressed interests. For 
+example, Pardos and Jiang (2020) developed a course recommendation algorithm that helps students discover courses of interest that 
+exist across departments, even though the course descriptions use widely different terminologies. This raises students’ awareness of a 
+broader variety of course options available to them. Thus, the user interface and algorithmic design of digital tools can have a sig-
+nificant influence on the types of information that shape an individual’s awareness set. 
+In this study, we examine four types of information awareness based on the specific information support tool we designed. First, our 
+tool provides access to official information about past students’ course enrollments, academic major and minor choices, and the first 
+career destination after graduation. The use of official data sources can substantially increase the reliability of the information pre-
+sented. This may enhance students’ trust in the information and encourage them to consider these academic and career paths more 
+seriously. Prior work on decision making in various contexts has found trust to have a strong influence on decision behaviors (e.g., 
+Ceolin et al., 2013; Kim et al., 2008), especially in high-stake decision contexts like academic and career decisions. 
+Second, the information support tool is designed to offer personalized information. It shows the paths of past students who share 
+similar interests indicated by the current student. Personalization is a common feature in search models that aim to make users aware 
+of information that is relevant to them. Personalized information is shown to help users spend less time on decision making and accept 
+a choice alternative suggested by the relevant content (Tam & Ho, 2006). 
+Third, the algorithm of the information support tool is designed to present diverse information about career alternatives, not just the 
+most relevant ones. Search and recommendation algorithms risk creating a “filter bubble” where users see increasingly homogeneous 
+information (Zuiderveen Borgesius et al., 2016; Nguyen et al., 2014). This risk can be particularly detrimental to students for career 
+decision making because their understanding of the world of work is still developing. Restricting students’ awareness of career options 
+to only familiar ones may hinder them from developing a well-rounded perspective on opportunities available in the world of work. 
+However, presenting information that is overly irrelevant or random could confuse users and reduce the trustworthiness of the tool. To 
+solve this issue, search algorithms have been developed to create “serendipitous” search results that are both relevant and unexpected 
+(Andr´e et al., 2009; Castells et al., 2021). In our information support tool, we carefully designed the search algorithm to balance 
+relevance and diversity. This strategy is supported by recent research that shows the importance of diversification in possible career 
+paths for career decisions (Gedrimiene et al., 2024). 
+Finally, the tool offers holistic information by integrating academic decisions with career choices, providing a broader context for 
+each career destination. Academic decisions have been shown to influence career outcomes, including access to further education 
+(Thomson, 2005) and job opportunities (Schmillen, 2019; Iannelli & Smyth, 2017; Thomson, 2005). By presenting holistic information 
+to students, it helps them understand the connection between their current academic choices to future career paths. It may reduce 
+students’ uncertainty about the steps needed to transition from education to the workforce. It may also encourage students to make 
+long-term plans and look beyond their immediate academic choices. 
+2. Methods 
+2.1. Context and participants 
+We recruited 234 undergraduate students to participate in a survey-based randomized controlled experiment at a large U.S. 
+research university where our information support tool was developed and made available to all students on campus. The tool allows 
+users to input their interests, and then display a diverse range of academic and career pathways from prior students who share similar 
+interests (Chen et al., 2022). We excluded participants from the analysis who were already frequent users of the tool and those who 
+spent less than five minutes in the study, as this is insufficient time to engage with the tool and complete the survey questions. Our final 
+sample consists of 214 students. This group comprised 22.9 % men and 77.1 % women, with a racial breakdown of 50.5 % Asian, 28.0 
+% White, 7.5 % Hispanic, 5.6 % Black, and 8.4 % with mixed race or ethnicity. Participants were enrolled in various colleges at the 
+university, and most participants (91.1 %) were in colleges that did not require students to declare a major until the second or third 
+year. Participants’ academic year distribution was 4.2 % first-year, 33.2 % second-year, 43.5 % third-year, 18.7 % fourth-year, and 0.5 
+% fifth-year and beyond. This distribution skewed toward upperclassmen, deviating from our initial aim to recruit more un-
+derclassmen, who typically face greater uncertainty and have more flexibility in exploring majors and career options. 
+2.2. Procedures 
+Participants completed the study via an online survey administered on Qualtrics. In the survey, participants were randomly 
+assigned to an intervention condition (N = 110), where they used the information support tool and completed a reflection exercise, or a 
+control condition (N = 104), where they completed a reflection exercise on their major and career interests. In the intervention 
+condition, participants were asked to describe the patterns they observed in alumni’s academic paths and career choices in the tool. 
+This writing task was designed to encourage meaningful interaction with the tool. For the control condition, we devised a reflection 
+exercise that requires a similar level of cognitive effort as the intervention reflection. It asked participants to reflect on their interests in 
+potential majors and careers, approaches they took to explore them, and insights they learned through their exploration. After 
+completing the exercise, participants in both conditions proceeded to the online survey to answer a set of questions. All study materials 
+are available online at osf.io/yj7a3/. 
+Y. Chen and R.F. Kizilcec                                                                                                                                                                                            
+\nJournal of Vocational Behavior 153 (2024) 104026
+5
+2.3. Information support tool intervention 
+The information support tool we used in this study is an interactive search tool that enables users to explore how past students with 
+similar interests made their choices on course, major, and career (Chen et al., 2022). The tool operates in several steps to strategically 
+provide users with tailored information. It first asks users to input academic information, including if they have declared a major and 
+what the (intended) major is. Then, users are asked to describe their interests in terms of keywords (e.g., “human-centered design”, 
+“natural language processing”, and “marketing”; see Fig. 1). This information is used for the search algorithm to identify alumni with 
+matching academic backgrounds and interests. The tool then shows users a list of courses that match their interest keywords offered by 
+the university and asks them to select those that are relevant. This step helps calibrate the search algorithm to provide results that more 
+accurately reflect the student’s interests in relation to the university’s offerings. Last, the tool displays visualizations of five alumni’s 
+academic pathways (Fig. 2). Each pathway consists of the person’s major and minor, semesterly course enrollment history, and their 
+first career destination after graduation, which could be an employment destination or a graduate studies program. The course records 
+are retrieved from the university registrar’s office, and the career records are retrieved from the university’s career services office, 
+which conducts a graduation survey. For 26.9 % of alumni, graduation records are missing due to survey non-response. After viewing 
+the search results, students can start a new search with different interest keywords and view alternative alumni pathways. 
+2.4. Measures 
+2.4.1. Self-efficacy in academic planning for career exploration 
+We adapted the Career Exploration and Decision Self-Efficacy-Brief Decision (CEDSE-BD) Scale (Lent et al., 2017) into a five-item 
+measure that emphasizes career exploration-focused academic planning (e.g., “I can find courses to gain career-relevant knowledge 
+Fig. 1. Screenshot of the information support tool’s search page which shows how students input their academic background and interests.  
+Y. Chen and R.F. Kizilcec                                                                                                                                                                                            
+\nJournal of Vocational Behavior 153 (2024) 104026
+6
+Fig. 2. Screenshot of the information support tool’s results page which shows an academic pathway and first career destination of a student with 
+similar interests who graduated. 
+Y. Chen and R.F. Kizilcec                                                                                                                                                                                            \nJournal of Vocational Behavior 153 (2024) 104026
+7
+and skills”). Participants rated each item on a 5-point scale (1 = not confident at all, 2 = slightly confident, 3 = moderately confident, 4 
+= very confident, 5 = extremely confident). We created a composite score by computing the mean, such that higher values indicate 
+greater self-efficacy (mean = 2.90, sd = 0.99, Cronbach’s alpha = 0.91). 
+2.4.2. Behavioral intentions for career exploration 
+We adapted the six-item Environment Exploration subscale in the Career Exploration Scale (CES; Stumpf et al., 1983) to measure 
+future behavioral intentions instead of past behaviors (participants answered “How likely or unlikely are you to take the following 
+actions in the next few months?”, e.g., “Investigate potential career directions.”). Participants rated each item on a 7-point scale (1 =
+very unlikely, 2 = moderately unlikely, 3 = slightly unlikely, 4 = neither likely nor unlikely, 5 = slightly likely, 6 = moderately likely, 
+7 = very likely). We created a composite score by computing the mean, such that higher values indicate stronger behavioral intentions 
+(mean = 5.86, sd = 1.04, Cronbach’s alpha = 0.78). 
+2.4.3. Career decision stage 
+Following the PIC model proposed by Gati and Asher (2001), we developed an item for each career decision stage. Specifically, the 
+response options include: the broad exploration stage, where students try to identify a manageable set of choice alternatives (“I’m 
+exploring potential careers”), the narrowing down stage, where they identify a smaller set of compatible alternatives (“I’m narrowing 
+down the list of potential careers”), the close comparison stage, where they compare the best alternatives (“I’m comparing just a few 
+likely careers”), and the decided stage, where they have made their decision (“I’ve made up my mind on what career to pursue”). Note 
+that the intervention remains relevant even for students in the final stage because it can help them explore specific occupations or 
+graduate programs in a decided career. 
+We combined the four stages into two broader stages for analysis. The first two stages are considered the early career decision stage 
+(N = 104), and the latter two stages are the late career decision stage (N = 110). Our choice to collapse the four stages into two (early 
+vs. late) for an exploratory analysis is motivated by the empirical observation that treatment effects are in the same direction within the 
+early and late stages (see Appendix for analysis results treating the stages as a continuous variable and visualizing group means for each 
+stage). Conceptually, the early career decision stage reflects students who are navigating through a broad set of career options, whether 
+it be expanding or narrowing down their options, while the late career decision stage reflects students who focus on a narrower set of 
+career options, whether it be gathering information about final career options or making up their minds and seeking specific jobs. 
+2.4.4. Information awareness 
+We conceptualized four types of information awareness that students may obtain either through informal approaches, such as 
+asking their upperclassmen, or through the use of the information support tool. Participants rated one item for each type of awareness 
+using a 7-point Likert scale (1 = strongly disagree, 2 = moderately disagree, 3 = slightly disagree, 4 = neither agree nor disagree, 5 =
+slightly agree, 6 = moderately agree, 7 = strongly agree). The first type is awareness of personalized information sources: “I can find 
+courses and jobs that I didn’t know before based on my interest.” The second type is awareness of holistic information sources from 
+academic to career choices: “I can tell what courses and majors lead to different careers.” The third type is awareness of diverse in-
+formation sources: “I can find a wide range of potential academic pathways relevant to my interests.” The last type is awareness of 
+official information sources: “I can find official information about individual students’ academic and career decisions.” 
+2.5. Analytic approach 
+In RQ1, we asked how the information support tool would influence students’ career exploration outcomes. We used linear 
+regression models to examine the causal effect of using the information support tool on the two career-related outcomes: self-efficacy 
+in career exploration-focused academic planning and behavioral intentions for career exploration. First, for confirmatory analysis, we 
+conducted a simple regression analysis for both outcomes with the experimental condition indicator (intervention vs. control) as the 
+only predictor. To test the robustness of our results, we included a set of covariates (participants’ gender, race, academic year, and 
+career decision stage). For non-significant results, we examined the region of practical equivalence (ROPE) under a Bayesian inference 
+framework to obtain a more nuanced understanding of our findings (Makowski, Ben-Shachar, & Lüdecke, 2019; Makowski, Ben- 
+Shachar, Chen, & Lüdecke, 2019). Next, for exploratory analysis, we added the career decision stage as a moderator of the inter-
+vention effect in the regression models. We also conducted mediation analyses with the four types of information awareness as me-
+diators and the two outcome measures. 
+In RQ2, we asked how students’ awareness of different information sources is associated with career exploration. We used linear 
+regression models to investigate what types of information awareness are significant predictors of the two career-related outcomes. 
+This provides correlational insights about effective ways to design information support tools. The four types of information awareness 
+are entered as predictors for the two career-related outcomes while controlling for the intervention treatment. We confirmed no 
+multicollinearity among the four types of information awareness (all VIF scores are below 2). To test the robustness of our results, we 
+added the same covariates as for RQ1. Furthermore, we fitted the same multiple linear regression models separately for participants in 
+each career decision stage. 
+Y. Chen and R.F. Kizilcec                                                                                                                                                                                            
+\nJournal of Vocational Behavior 153 (2024) 104026
+8
+3. Results 
+3.1. Effects on self-efficacy and behavioral intentions 
+We first examined how using the information support tool (the intervention) influenced students’ self-efficacy and behavioral 
+intentions. Overall, the tool did not significantly increase self-efficacy (t(212) = 0.86, p = 0.39, Cohen’s d = 0.06) or behavioral in-
+tentions (t(212) = 0.35, p = 0.73, d = 0.02) across all participants. Fig. 3 and Fig. 4 illustrate the mean of the overall effect with 
+standard error bars for each outcome measure by condition. These null results remained robust when controlling for gender, race, 
+academic year, and career decision stage. We used the ROPE method to evaluate the null result: the observed effects are categorized as 
+having “undecided significance” under an expected change of 0.3 points on the Likert scale, which corresponds to a Cohen’s d of 
+approximately 0.3 due to pooled SD being close to 1 for both outcomes (self-efficacy: 100 % Credible Interval = [  0.32, 0.58], 90.28 % 
+in ROPE; behavioral intentions: 100 % Credible Interval = [  0.57, 0.66], 95.08 % in ROPE). 
+Despite no significant main effect, we found evidence that the tool supported students at the late career decision stage (i.e. those 
+who are at the close comparison or decided career stage). For self-efficacy, we found that students’ career decision stage significantly 
+moderated the intervention effect (effect of adding the intervention-by-stage interaction to the model: F(2,210) = 4.19, p = 0.04). 
+Using the full regression model, we found that the intervention significantly increased self-efficacy for students at the late career stage 
+by 13.1 % (t(210) = 2.04, p = 0.04, d = 0.19), while it reduced self-efficacy for students at the early career stage, though not 
+significantly (t(210) =  0.17, p = 0.38, d =  0.09). Fig. 3 shows this subgroup effect on self-efficacy. 
+For behavioral intentions, we found a similar moderation effect by students’ career stage (effect of adding the intervention-by-stage 
+interaction to the model: F(2, 210) = 5.59, p < 0.01). Using the full regression model, we found that the intervention significantly 
+increased students’ behavioral intentions for career exploration at the late career stage by 7.2 % (t(210) = 2.13, p = 0.03, d = 0.24), but 
+it reduced students’ behavioral intentions at the early career stage, though not significantly (t(210) =  1.70, p = 0.09, d =  0.15). 
+Fig. 4 shows this subgroup effect on behavioral intentions. 
+To explore the mechanism by which the intervention influenced the self-efficacy and behavioral intentions of students in a late 
+career decision stage, we conducted a mediation analysis (Tingley et al., 2014). Given that our data collection was cross-sectional, we 
+can obtain causally robust estimates for the intervention effect on the mediator and outcome, but interpretations of the effect of the 
+mediator on the outcome are not causal (Stone-Romero & Rosopa, 2011). We examined the following potential mediators of the 
+intervention effect on these two career exploration outcomes: awareness of personalized information sources, awareness of diversified 
+information sources, awareness of holistic information sources, and awareness of official information sources. We found one of the four 
+potential mediators to be statistically significant for one of the two outcome measures: awareness of official information sources on 
+students’ academic and career choices appears to mediate the intervention effect on self-efficacy. This potential mediator accounted 
+for 57.7 % of the variance associated with the treatment effect on self-efficacy (Fig. 5; average mediation effect: coef. = 0.23, p < 0.01; 
+average direct effect: coef. = 0.15, p = 0.43; total effect: coef. = 0.38, p = 0.05). Thus, brief exposure to the information tool raised 
+students’ awareness of official information sources. Students’ increased self-efficacy in career exploration may be mediated through 
+their increased awareness of information sources. 
+Fig. 3. Effect on self-efficacy in academic planning for career exploration overall and by career decision stage. Error bars represent 1 standard error 
+above and below the mean. 
+Y. Chen and R.F. Kizilcec                                                                                                                                                                                            
+\nJournal of Vocational Behavior 153 (2024) 104026
+9
+3.2. Information awareness as a predictor of career exploration 
+After the confirmatory analysis of the intervention effects, we conducted an exploratory regression analysis on the survey data to 
+learn more about what factors predict students’ self-efficacy and behavioral intentions in career exploration. Our primary interest was 
+in understanding the relationship between the two career exploration outcomes and different types of information awareness. Table 1 
+shows results from two multiple regression models for each career exploration outcome, one focused on awareness of information (i.e., 
+a base model), and another one that adjusted for demographic variables, including gender, race, academic year, and career decision 
+stage (i.e., a full model). All models also controlled for the experimental condition, but it is not the focus of these analyses. 
+For self-efficacy, students’ awareness of holistic information sources and their awareness of official information sources mattered 
+most for enhancing self-efficacy. The strength of the positive associations remained relatively large compared to other variables and 
+was statistically significant even after adjusting for demographic variables. For behavioral intentions, students’ awareness of holistic 
+information sources and diverse information sources were robust and marginally significant predictors of behavioral intentions, even 
+when controlling for demographics. 
+Based on the finding that students’ career decision stage moderated the intervention effect in the analysis above, we also inves-
+tigated predictors of students’ self-efficacy and behavioral intentions in career exploration separately for those in their early and late 
+career decision stages. Table 2 shows results for the same full regression models as in Table 1 but fitted to the subgroups of students 
+who identified with each career decision stage. As expected, based on the findings reported above, the intervention effect was a 
+significant predictor of both career exploration outcomes in the late-stage subgroup. 
+For self-efficacy, the types of information awareness that mattered the most were consistent with the previous results from the full 
+sample. For both students in their early career decision stage and their late career decision stage, the awareness of holistic information 
+Fig. 4. Effect on behavioral intentions in career exploration overall and by career decision stage. Error bars represent 1 standard error above and 
+below the mean. 
+Fig. 5. Mediation analysis results: awareness of official information sources is a significant mediator of the intervention effect on self-efficacy 
+(analysis for students in the late career decision stage; coefficients are shown with standard errors in parentheses; *** p < 0.001, ** p < 0.01, * 
+p < 0.05). 
+Y. Chen and R.F. Kizilcec                                                                                                                                                                                            
+\nJournal of Vocational Behavior 153 (2024) 104026
+10
+sources and awareness of official information sources were significantly associated with self-efficacy. However, for behavioral in-
+tentions, students valued different types of information awareness. For those in their early career decision stage, awareness of holistic 
+information sources significantly mattered for their behavioral intentions, while for those in their late career decision stage, this kind of 
+information awareness did not significantly matter anymore. 
+4. Discussion 
+This study investigates the effectiveness of showing college students authentic examples of academic and career trajectories to 
+support their career exploration, specifically their self-efficacy in academic planning for career exploration and their behavioral in-
+tentions for career exploration. We conducted a randomized online field experiment to test our hypotheses that both career exploration 
+outcomes would be positively impacted by the intervention. However, we did not find significant evidence that the information 
+support tool improved either outcome on the whole. We discuss three potential explanations for why this particular intervention did 
+not significantly impact these outcomes. 
+First, the amount of exposure and engagement with the intervention may have been too low to produce an observable effect. The 
+participants may not have had enough time to meaningfully engage with the information provided by the tool, despite prompting them 
+to write about their insights from using the tool. Students in the intervention group typically spent only 5.2 min (median) using the 
+information tool. This amount of engagement might have been insufficient to influence self-efficacy or behavioral intentions 
+Table 1 
+Multivariate regression results using information awareness to predict career exploration outcomes in self-efficacy and behavioral intentions. Co-
+efficients are shown in the table together with standard errors.   
+Self-efficacy in academic planning for career 
+exploration 
+Behavioral intentions in career exploration 
+Awareness of personalized information 
+sources 
+  0.01 
+(0.05) 
+  0.05 
+(0.05) 
+0.01 
+(0.06) 
+0.00 
+(0.06) 
+Awareness of holistic information sources 0.16*** 
+(0.06) 
+0.20*** 
+(0.05) 
+0.11* 
+(0.06) 
+0.11* 
+(0.06) 
+Awareness of diverse information sources 0.04 
+(0.05) 
+0.03 
+(0.05) 
+0.14** 
+(0.06) 
+0.12* 
+(0.06) 
+Awareness of official information sources 0.15*** 
+(0.04) 
+0.14*** 
+(0.04) 
+  0.01 
+(0.05) 
+0.00 
+(0.05) 
+Condition: Intervention 0.03 
+(0.13) 
+0.05 
+(0.12) 
+0.10 
+(0.15) 
+0.12 
+(0.15) 
+Gender: Female    0.19 
+(0.14)  
+0.05 
+(0.16) 
+Race: Asian    0.34 
+(0.26)  
+0.57* 
+(0.30) 
+Race: Black  0.02 
+(0.23)  
+0.19 
+(0.27) 
+Race: Hispanic  0.41*** 
+(0.14)  
+0.46*** 
+(0.17) 
+Race: Mixed  0.16 
+(0.26)  
+0.73** 
+(0.31) 
+Race: Other  0.32 
+(0.36)  
+  0.25 
+(0.43) 
+Academic year: Second-year    0.07 
+(0.31)  
+  0.06 
+(0.37) 
+Academic year: Third-year    0.14 
+(0.31)  
+  0.02 
+(0.36) 
+Academic year: Fourth-year    0.20 
+(0.33)  
+0.14 
+(0.39) 
+Academic year: Fifth-year and beyond  0.73 
+(0.90)  
+0.04 
+(1.05) 
+Career decision stage: Narrowing down  0.17 
+(0.17)  
+0.42** 
+(0.20) 
+Career decision stage: Close comparison  0.13 
+(0.19)  
+0.65*** 
+(0.22) 
+Career decision stage: Decided  0.89*** 
+(0.18)  
+0.54** 
+(0.21) 
+Intercept 1.23 
+(0.30) 
+1.13 
+(0.44) 
+4.53 
+(0.33) 
+3.96 
+(0.52) 
+Observations 214 214 214 214 
+Adjusted R2 0.17 0.29 0.06 0.11 
+F statistic F(5, 208) = 9.47, p <
+0.01 
+F(18, 195) = 5.83, p <
+0.01 
+F(5, 208) = 3.67, p <
+0.01 
+F(18, 195) = 2.50, p <
+0.01 
+Note: *** p < 0.01, ** p < 0.05, * p < 0.1; Reference groups for the categorical variables: gender = male, race = White, academic year = first-year, 
+career decision stage = broad exploration. 
+Y. Chen and R.F. Kizilcec                                                                                                                                                                                            \nJournal of Vocational Behavior 153 (2024) 104026
+11
+significantly. We expect that providing students with more time to utilize the tool in a natural way, and timing the study to align with 
+academic and career decision periods would increase motivation to use the tool and meaningful engagement with it. For example, 
+embedding the tool into career service seminars related to finding a job or internship could provide a more relevant and impactful 
+experience. 
+Second, our two key outcome measures may not have captured how reviewing authentic example trajectories benefits students. Our 
+measures were adapted from the Career Exploration and Decision Self-Efficacy-Brief Decision (CEDSE-BD) Scale (Lent et al., 2017) and 
+the Environment Exploration subscale in the Career Exploration Scale (CES; Stumpf et al., 1983). These scales have yet to be thor-
+oughly tested in experimental studies with process-based perspective interventions for career decision making. While items in these 
+scales account for the process-based aspect of career decision making (Lent & Brown, 2020), they still primarily address content-based 
+outcomes, such as self-efficacy in finding matching information. The process-based approach emphasizes individuals’ abilities to 
+proactively make sense of the career decision-making process and the consequences of various career decisions (Savickas, 2005; 
+Savickas, 2012). Process-based interventions can likely enhance students’ understanding of the complexity of the world of work. This 
+understanding may not translate into immediate, actionable strategies for finding a matching career, and may even increase students’ 
+feelings of uncertainty. As a result, these scales may not have been sensitive enough to capture beneficial changes from a process-based 
+intervention approach (Gati, 2013; Xu, 2021). 
+Third, the design of the tool may have failed to convey the potential benefits of reviewing authentic academic and career 
+Table 2 
+Multivariate regression results using information awareness to predict career exploration outcomes in self-efficacy and behavioral intentions by 
+career decision stage. Coefficients are shown in the table together with standard errors.   
+Self-efficacy in academic planning for career 
+exploration 
+Behavioral intentions in career exploration 
+Early career decision 
+stage 
+Late career decision stage Early career decision 
+stage 
+Late career decision stage 
+Awareness of personalized information 
+sources 
+  0.04 
+(0.08) 
+  0.04 
+(0.08) 
+0.04 
+(0.10) 
+0.01 
+(0.08) 
+Awareness of holistic information sources 0.19** 
+(0.08) 
+0.25*** 
+(0.07) 
+0.23** 
+(0.10) 
+0.07 
+(0.08) 
+Awareness of diverse information sources 0.05 
+(0.08) 
+  0.01 
+(0.07) 
+0.13 
+(0.10) 
+0.08 
+(0.08) 
+Awareness of official information sources 0.13* 
+(0.07) 
+0.11* 
+(0.06) 
+  0.01 
+(0.09) 
+  0.03 
+(0.06) 
+Condition: Intervention   0.27 
+(0.18) 
+0.39** 
+(0.19) 
+  0.29 
+(0.22) 
+0.50** 
+(0.19) 
+Gender: Female   0.23 
+(0.21) 
+  0.14 
+(0.19) 
+0.13 
+(0.27) 
+0.10 
+(0.63) 
+Race: Asian   0.73 
+(0.53) 
+  0.27 
+(0.31) 
+0.85 
+(0.67) 
+0.44 
+(0.32) 
+Race: Black   0.16 
+(0.32) 
+0.18 
+(0.35) 
+0.43 
+(0.41) 
+  0.03 
+(0.35) 
+Race: Hispanic 0.31 
+(0.20) 
+0.42* 
+(0.22) 
+0.61** 
+(0.25) 
+0.09 
+(0.23) 
+Race: Mixed 0.01 
+(0.46) 
+0.13 
+(0.33) 
+0.89 
+(0.58) 
+0.58* 
+(0.34) 
+Race: Other 0.10 
+(0.62) 
+0.59 
+(0.62) 
+  0.90 
+(0.79) 
+0.48 
+(0.63) 
+Academic year: Second-year   0.28 
+(0.36) 
+0.46 
+(0.87) 
+  0.32 
+(0.46) 
+1.17 
+(0.89) 
+Academic year: Third-year   0.27 
+(0.36) 
+0.27 
+(0.86) 
+  0.11 
+(0.45) 
+0.95 
+(0.88) 
+Academic year: Fourth-year   0.22 
+(0.42) 
+0.21 
+(0.86) 
+  0.26 
+(0.53) 
+1.27 
+(0.88) 
+Academic year: Fifth-year and beyond 0.38 
+(0.93)  
+  0.37 
+(1.17)  
+Career decision stage: Narrowing down 0.13 
+(0.18)  
+0.37* 
+(0.23)  
+Career decision stage: Decided  0.81*** 
+(0.18)  
+  0.07 
+(0.18) 
+Intercept 1.47 
+(0.58) 
+0.62 
+(0.99) 
+3.43 
+(0.73) 
+3.81 
+(1.01) 
+Observations 104 110 104 110 
+Adjusted R2 0.18 0.32 0.19 0.04 
+F statistics F(16, 87) = 2.40, p <
+0.01 
+F(15, 94) = 4.36, p <
+0.01 
+F(16, 87) = 2.49, p <
+0.01 
+F(15, 94) = 1.29, p =
+0.22 
+Note: *** p < 0.01, ** p < 0.05, * p < 0.1; Reference groups for the categorical variables: gender = male, race = White, academic year = first-year, 
+career decision stage (early career decision stage sample) = broad exploration, career decision stage (late career decision stage sample) = close 
+comparison; There is no student in the fifth-year and beyond in the late career decision stage sample. 
+Y. Chen and R.F. Kizilcec                                                                                                                                                                                            
+\nJournal of Vocational Behavior 153 (2024) 104026
+12
+trajectories. Our exploratory analysis identified types of information awareness that are predictive of higher self-efficacy and 
+behavioral intentions for career exploration. Moreover, our mediation analysis suggested potential explanations for how the tool 
+design did (or did not) convey these types of information awareness. We found two main predictors of higher self-efficacy: awareness 
+of official information about past students’ choices, and awareness of holistic information that spans from academic paths to career 
+choices. When students have access to reliable and detailed accounts of others’ academic decisions and their career outcomes, instead 
+of fragmented and unreliable information, it can make them feel more confident about their future plans and bolsters their self- 
+efficacy. For behavioral intentions, we found that awareness of diverse information is an important predictor. Awareness of diverse 
+information could inspire students to explore new career paths previously unconsidered, and thus enhance their behavioral intentions 
+for career exploration. Additionally, students’ awareness of holistic information is a significant predictor of their behavioral intentions. 
+Holistic representation of information can help students see concrete steps toward a potential career goal, and thus motivate them to 
+engage in career exploration activities. 
+Our exploratory regression analysis shows that these types of information awareness are significant predictors of career exploration 
+outcomes. While the design of our information support tool was intended to enhance all four types of information awareness, we found 
+only one – awareness of official information sources – to be a significant mediator for only one career exploration outcome – self- 
+efficacy — and only for students in their late career decision stage. This pattern of mostly null results suggests that the information 
+provided through the tool did not translate into awareness of this information for most participants. The discrepancy is echoed in 
+technology affordance theory which posits that affordances may be present but not perceived (Gaver, 1996). Users may not perceive an 
+existing technology affordance because they misunderstand the characteristics of the technology (Wang et al., 2018). Prior literature 
+provides little insight into the reasons behind the discrepancy between information transparency and information awareness. 
+Nonetheless, Hosseini et al. (2018) provide some guidance on how to make information transparency produce meaningful results. 
+Their Transparency Depth Pyramid model distinguishes three levels of information transparency in information systems: data 
+transparency, process transparency, and policy transparency. As the level of transparency is progressively addressed, the information 
+becomes increasingly recognized by users. Our information support tool mainly addresses data transparency and process transparency 
+by showing what information is provided (i.e., official information sources) and how the information is provided (i.e., personalized, 
+holistic, and diverse information sources). However, there was a lack of policy transparency, which is about explaining why the in-
+formation is provided. This gap may have hindered students from fully comprehending and engaging with the information tool. Future 
+designs of such information support tools should explicitly clarify the relevance and purpose of information provision to help students 
+effectively use it for career decision making. 
+While there was no significant effect overall, our exploration into subgroup effects uncovered that the tool was significantly 
+effective for those in their late career decision stage. These students are comparing a few careers or have decided on their careers and 
+are investigating specific jobs. Contrary to our original hypotheses, the tool did not have a significant effect on students in their early 
+career decision stage. This pattern of exploratory results suggests that students in their late career decision stage are better able to 
+comprehend the utility of the information provided by the tool. One possible explanation is that students in their late career stage are 
+closer to graduation and face more pressure to finalize their career decisions (Guan et al., 2015). This may have led them to pay more 
+attention to the information provided by the tool. Additionally, these students may have accumulated experiences and knowledge 
+about academic and career pathways, and thus are better prepared to identify and utilize useful information. Moreover, our explor-
+atory analysis shows that the predictors of information awareness are relatively constant between students at an early and late decision 
+stage. This suggests that the varied impact of the information support tool is less likely due to different types of awareness, but 
+potentially due to different levels of attention and ability to use the information effectively. 
+The varied impact of information support on students at different career decision stages suggests a need for additional professional 
+support for those in the early stages of their career decisions. For example, the tool can be combined with human advising services, 
+such as university career counseling sessions. Counselors can contextualize and motivate various academic and career trajectories. 
+They can also assist students in identifying the most suitable career options among all options presented by the information support 
+tool. This approach could help students better utilize information support in their decision-making process by simplifying the decision 
+task and reducing the complexity of the choice (Chernev et al., 2015). 
+Our findings contribute to the literature on career exploration. The most recent comprehensive review of the career exploration 
+literature noted the lack of research addressing causal claims and called for more studies using experimental or longitudinal designs to 
+avoid endogeneity bias (Jiang et al., 2019). It also argued for research to better understand technology use in career exploration 
+activities, given the increasingly prominent role technology plays in information seeking. Our study responds to both calls by con-
+ducting a randomized controlled experiment to understand the causal effects of an information support tool on career exploration. The 
+limited effect that we observed in our study underscores the potential discrepancies between findings based on purely correlational 
+data and those derived from randomized controlled experiments. Our findings underscore the importance of collecting causal evidence 
+to evaluate the impact (or lack thereof) of technologies intended to support career exploration. We suggest that future studies on career 
+decision making adapt outcome measures with better ecological and predictive validity than the ones we used. In fact, a promising 
+direction for future research could be to develop self-report scales that not only measure theoretical constructs but also possess strong 
+predictive validity of consequential behaviors. 
+Our work also extends the literature on the process-based perspective in career decision making. Most prior studies on supporting 
+career exploration adopt the content-based perspective. Individual characteristics, such as preferences, are matched with vocational 
+environments to identify suitable career choices (Dozier et al., 2015; Holland, 1997; Parsons, 1909). These interventions were proven 
+effective by providing actionable guidance that helps individuals find matching careers. Process-based perspectives are posited to be 
+more adaptive to the evolving nature of the future of work, where job characteristics are increasingly uncertain and subject to changes 
+Y. Chen and R.F. Kizilcec                                                                                                                                                                                            
+\nJournal of Vocational Behavior 153 (2024) 104026
+13
+(Gati & Kulcsar, 2021). Despite the theoretical appeal of this perspective, the claimed advantages of implementing such approaches 
+remain empirically untested. The lack of significant findings in our study indicates that more empirical work is needed to demonstrate 
+the ostensible benefits of process-based interventions for students. Importantly, the value of the process-based approach may not lie in 
+tangible decision outcomes. Outcome measures may need to focus on the decision-making process itself. This shift in focus makes 
+technological tools critical means to provide a deeper and more accurate understanding of the potential benefits of process-based 
+interventions. Digital tools capture data on decision processes through individuals’ digital traces, which offers a direct observation 
+of behaviors related to the decision process. For example, future research can investigate how individuals engage with technology and 
+find previously unconsidered career paths. 
+This study has several limitations. First, we cannot make causal claims on how different types of information awareness may affect 
+students’ career exploration outcomes. Our experiment only allows us to understand the causal effect of the information support tool as 
+a whole. Future studies may design randomized controlled experiments that control for varying technology affordances within an 
+information support tool. This would allow for a better understanding of how particular aspects of information support influence 
+career decision outcomes. Second, the ecological validity of our study is limited as it was conducted as part of an online survey 
+experiment. Participants interacted with the tool mainly for the purpose of the study, and the outcomes were measured by self-report 
+questions. This kind of experiment setup allows for a higher internal validity as it can control for more noise than a longitudinal field 
+experiment. However, it may be limited in reflecting the effectiveness of information support in the real world. Future studies should 
+conduct field experiments, possibly using a randomized encouragement design, to understand the impact of the tool when students 
+engage with it in their actual career exploration process, driven by genuine motivation and need. 
+5. Conclusion 
+Our study highlights the importance of information support in career decision-making processes. In particular, we demonstrate the 
+nuanced effect of an information support tool on students’ self-efficacy and behavioral intentions at different stages of their career 
+exploration journey. Our findings suggest avenues for future research to delve deeper into the mechanisms through which information 
+support influences career exploration outcomes and how technology can be designed to cater to the diverse needs of students at 
+different career decision stages. The insights gained from this research contribute to the academic understanding of information 
+support in decision processes and offer practical guidance for the design and implementation of effective career support tools in 
+educational settings. 
+CRediT authorship contribution statement 
+Youjie Chen: Writing – review & editing, Writing – original draft, Methodology, Investigation, Formal analysis, Conceptualization. 
+Ren´e F. Kizilcec: Writing – review & editing, Writing – original draft, Supervision, Methodology, Investigation, Conceptualization. 
+Declaration of competing interest 
+The authors declare that they have no known competing financial interests or personal relationships that could have appeared to 
+influence the work reported in this paper. 
+Data availability 
+Data will be made available on request. 
+Acknowledgements 
+This work was supported by Cornell University’s Offices of the University Registrar, Career Services, and Vice Provost for Un-
+dergraduate Education. We would also like to thank Wentao Guo, Arnaav Sareen, Hans Sung, and Xinyu Gao for contributing to the 
+codebase of the tool. 
+Appendix A 
+We investigated how the career decision stage moderates the impact of the information support tool on career exploration. Students 
+responded to a survey item that categorized them into four stages: broad exploration, narrowing down, close comparison, and decided. 
+In the main text, we combined the four stages into two broader stages for analysis. As a robustness check, we also repeated our analysis 
+treating students’ career decision stage as a continuous variable. This approach codes the four stages of career decision making (i.e., 
+broad exploration, narrowing down, close comparison, and decided) as consecutive integers (i.e., 1, 2, 3, and 4). We found positive 
+interaction effects, as in the binary specification, but the interaction was not statistically significant anymore for self-efficacy (self- 
+efficacy: t(210) = 1.13, p = 0.26; behavioral intentions: t(210) = 2.63, p = 0.01). Figs. A1 and A2 illustrate the intervention effect on 
+students’ self-efficacy and behavioral intentions, respectively, within each of the four career decision stages. The figures show 
+exploratory evidence of a differential impact of the intervention. The direction of impact is more alike for students in the two early 
+career decision stages and for those in the two later career decision stages. For self-efficacy in Fig. A1, we found that the intervention 
+Y. Chen and R.F. Kizilcec                                                                                                                                                                                            
+\nJournal of Vocational Behavior 153 (2024) 104026
+14
+had a significant positive effect only among students who were in the “close comparison” career decision stage (t(44) = 0.81, p = 0.01). 
+For behavioral intentions in Fig. A2, we found a significant intervention effect only for students in the “decided” career decision stage (t 
+(62) = 0.57, p = 0.01). 
+Fig. A1. Effect on self-efficacy in academic planning for career exploration across the four career decision stages. Error bars represent 1 standard 
+error above and below the mean.  
+Fig. A2. Effect on behavioral intentions in career exploration across the four career decision stage. Error bars represent 1 standard error above and 
+below the mean. 
+References 
+Andr´e, P., Schraefel, M. C., Teevan, J., & Dumais, S. T. (2009). Discovery is never by chance: Designing for (un) serendipity. Proceedings of the Seventh ACM Conference 
+on Creativity and Cognition, 305–314. 
+Armstrong, P. I., & Anthoney, S. F. (2009). Personality facets and RIASEC interests: An integrated model. Journal of Vocational Behavior, 75(3), 346–359. 
+Blustein, D. L. (1997). A context-rich perspective of career exploration across the life roles. The Career Development Quarterly, 45(3), 260–274. 
+Bruch, E., Feinberg, F., & Lee, K. Y. (2016). Extracting multistage screening rules from online dating activity data. Proceedings of the National Academy of Sciences, 113 
+(38), 10530–10535. 
+Canche, M. S. G., D’Amico, M. M., Rios-Aguilar, C., & Salas, S. (2014). It’s who you know: Leveraging social networks for college and careers. The Community College 
+Enterprise, 20(1), 17. 
+Castells, P., Hurley, N., & Vargas, S. (2021). Novelty and diversity in recommender systems. In Recommender systems handbook (pp. 603–646). Springer.  
+Ceolin, D., Van Hage, W. R., Schreiber, G., & Fokkink, W. (2013). Assessing trust for determining the reliability of information. Situation Awareness with Systems of 
+Systems, 209–228. 
+Chambliss, D. F., & Takacs, C. G. (2014). How college works. Harvard University Press.  
+Chaturapruek, S., Dalberg, T., Thompson, M. E., Giebel, S., Harrison, M. H., Johari, R., … Kizilcec, R. F. (2021). Studying undergraduate course consideration at scale. 
+AERA open, 7, Article 2332858421991148. 
+Chen, Y., Fu, A., Lee, J. J. L., Wilkie Tomasik, I., & Kizilcec, R. F. (2022). Pathways: exploring academic interests with historical course enrollment records. In 
+Proceedings of the Ninth ACM Conference on Learning@ Scale (pp. 222–333). 
+Chernev, A., B¨ockenholt, U., & Goodman, J. (2015). Choice overload: A conceptual review and meta-analysis. Journal of Consumer Psychology, 25(2), 333–358. 
+Cheung, R., & Arnold, J. (2010). Antecedents of career exploration among Hong Kong Chinese university students: Testing contextual and developmental variables. 
+Journal of Vocational Behavior, 76(1), 25–36. 
+Cheung, R., & Arnold, J. (2014). The impact of career exploration on career development among Hong Kong Chinese university students. Journal of College Student 
+Development, 55(7), 732–748. 
+Cheung, R., & Jin, Q. (2016). Impact of a career exploration course on career decision making, adaptability, and relational support in Hong Kong. Journal of Career 
+Assessment, 24(3), 481–496. 
+Y. Chen and R.F. Kizilcec                                                                                                                                                                                            
+\nJournal of Vocational Behavior 153 (2024) 104026
+15
+Choi, B. Y., Park, H., Yang, E., Lee, S. K., Lee, Y., & Lee, S. M. (2012). Understanding career decision self-efficacy: A meta-analytic approach. Journal of Career 
+Development, 39(5), 443–460. https://doi.org/10.1177/0894845311398042 
+Deng, C.-P., Armstrong, P. I., & Rounds, J. (2007). The fit of Holland’s RIASEC model to US occupations. Journal of Vocational Behavior, 71(1), 1–22. 
+Dozier, V. C., Sampson, J. P., Jr., Lenz, J. G., Peterson, G. W., & Reardon, R. C. (2015). The impact of the self-directed search form R internet version on counselor-free 
+career exploration. Journal of Career Assessment, 23(2), 210–224. 
+Flum, H., & Blustein, D. L. (2000). Reinvigorating the study of vocational exploration: A framework for research. Journal of Vocational Behavior, 56(3), 380–404. 
+Garcia, P. R. J. M., Restubog, S. L. D., Bordia, P., Bordia, S., & Roxas, R. E. O. (2015). Career optimism: The roles of contextual support and career decision-making 
+self-efficacy. Journal of Vocational Behavior, 88, 10–18. 
+Gati, I. (2013). Advances in career decision making. In Handbook of vocational psychology (pp. 183–215). 
+Gati, I., & Asher, I. (2001). Prescreening, in-depth exploration, and choice: From decision theory to career counseling practice. The Career Development Quarterly, 50 
+(2), 140–157. 
+Gati, I., & Kulcsar, V. (2021). Making better career decisions: From challenges to opportunities. Journal of Vocational Behavior, 126, Article 103545. 
+Gati, I., Levin, N., & Landman-Tal, S. (2019). Decision-making models and career guidance. In International handbook of career guidance. https://doi.org/10.1007/978- 
+3-030-25153-6_6 
+Gaver, W. W. (1996). Situating action II: Affordances for interaction: The social is material for design. Ecological Psychology, 8(2), 111–129. 
+Gedrimiene, E., Celik, I., Kaasila, A., M¨akitalo, K., & Muukkonen, H. (2024). Artificial intelligence (AI)-enhanced learning analytics (LA) for supporting career 
+decisions: Advantages and challenges from user perspective. Education and Information Technologies, 29(1), 297–322. 
+Gelatt, H. B. (1962). Decision-making: A conceptual frame of reference for counseling. Journal of Counseling Psychology, 9(3), 240. 
+Germeijs, V., & Verschueren, K. (2007). High school students’ career decision-making process: Consequences for choice implementation in higher education. Journal 
+of Vocational Behavior, 70(2), 223–241. 
+Gigerenzer, G., & Goldstein, D. G. (2011). The recognition heuristic: A decade of research. Judgment and Decision making, 6(1), 100–121. 
+Guan, Y., Wang, F., Liu, H., Ji, Y., Jia, X., Fang, Z., Li, Y., Hua, H., & Li, C. (2015). Career-specific parental behaviors, career exploration and career adaptability: A 
+three-wave investigation among Chinese undergraduates. Journal of Vocational Behavior, 86, 95–103. 
+Hackett, G., & Betz, N. E. (1981). A self-efficacy approach to the career development of women. Journal of Vocational Behavior, 18(3), 326–339. 
+Hirschi, A. (2009). Career adaptability development in adolescence: Multiple predictors and effect on sense of power and life satisfaction. Journal of Vocational 
+Behavior, 74(2), 145–155. 
+Hirschi, A., Lee, B., Porfeli, E. J., & Vondracek, F. W. (2013). Proactive motivation and engagement in career behaviors: Investigating direct, mediated, and moderated 
+effects. Journal of Vocational Behavior, 83(1), 31–40. 
+Hoban, P. R., & Bucklin, R. E. (2015). Effects of internet display advertising in the purchase funnel: Model-based insights from a randomized field experiment. Journal 
+of Marketing Research, 52(3), 375–393. 
+Holland, J. L. (1997). Making vocational choices: A theory of vocational personalities and work environments (3rd ed.). Odessa, FL: Psychological Assessment Resources.  
+Holland, N. E. (2011). The power of peers: Influences on postsecondary education planning and experiences of African American students. Urban Education, 46(5), 
+1029–1055. 
+Hood, A. B., & Johnson, R. W. (1991). Assessment in counseling: A guide to the use of psychological assessment procedures. American Association for Counseling.  
+Hosseini, M., Shahri, A., Phalp, K., & Ali, R. (2018). Four reference models for transparency requirements in information systems. Requirements Engineering, 23, 
+251–275. 
+Iannelli, C., & Smyth, E. (2017). Curriculum choices and school-to-work transitions among upper-secondary school leavers in Scotland and Ireland. Journal of 
+Education and Work, 30(7), 731–740. 
+Jiang, Z., Newman, A., Le, H., Presbitero, A., & Zheng, C. (2019). Career exploration: A review and future research agenda. Journal of Vocational Behavior, 110(2018), 
+338–356. https://doi.org/10.1016/j.jvb.2018.08.008 
+Katz, M. (1966). A model of guidance for career decision-making. Vocational Guidance Quarterly, 15(1), 2–10. 
+Kazi, A. S., & Akhlaq, A. (2017). Factors affecting students’ career choice. Journal of Research and Reflections in Education, 2(2), 187–196. 
+Kim, D. J., Ferrin, D. L., & Rao, H. R. (2008). A trust-based consumer decision-making model in electronic commerce: The role of trust, perceived risk, and their 
+antecedents. Decision Support Systems, 44(2), 544–564. 
+Kleine, A.-K., Schmitt, A., & Wisse, B. (2021). Students’ career exploration: A meta-analysis. Journal of Vocational Behavior, 131, Article 103645. 
+Kulcs´ar, V., Dobrean, A., & Gati, I. (2020). Challenges and difficulties in career decision making: Their causes, and their effects on the process and the decision. Journal 
+of Vocational Behavior, 116, Article 103346. 
+Kwok, C. Y. N. (2018). Managing uncertainty in the career development of emerging adults: Implications for undergraduate students. Australian Journal of Career 
+Development, 27(3), 137–149. 
+Leal-Muniz, V., & Constantine, M. G. (2005). Predictors of the career commitment process in Mexican American college students. Journal of Career Assessment, 13(2), 
+204–215. 
+Lent, R. W., & Brown, S. D. (2020). Career decision making, fast and slow: Toward an integrative model of intervention for sustainable career choice. Journal of 
+Vocational Behavior, 120, Article 103448. https://doi.org/10.1016/j.jvb.2020.103448 
+Lent, R. W., Brown, S. D., & Hackett, G. (1994). Toward a unifying social cognitive theory of career and academic interest, choice, and performance. Journal of 
+Vocational Behavior, 45(1), 79–122. 
+Lent, R. W., & Brown, S. D. (2013). Social cognitive model of career self-management: Toward a unifying view of adaptive career behavior across the life span. Journal 
+of Counseling Psychology, 60(4), 557. 
+Lent, R. W., & Brown, S. D. (2019). Social cognitive career theory at 25: Empirical status of the interest, choice, and performance models. Journal of Vocational 
+Behavior, 115(June), Article 103316. https://doi.org/10.1016/j.jvb.2019.06.004 
+Lent, R. W., Brown, S. D., & Hackett, G. (1996). Career development from a social cognitive perspective. Career Choice and Development, 3, 373–421. 
+Lent, R. W., Brown, S. D., & Hackett, G. (2000). Contextual supports and barriers to career choice: A social cognitive analysis. Journal of Counseling Psychology, 47(1), 
+36. 
+Lent, R. W., Ireland, G. W., Penn, L. T., Morris, T. R., & Sappington, R. (2017). Sources of self-efficacy and outcome expectations for career exploration and decision- 
+making: A test of the social cognitive model of career self-management. Journal of Vocational Behavior, 99, 107–117. 
+Lent, R. W., Sheu, H.-B., Singley, D., Schmidt, J. A., Schmidt, L. C., & Gloster, C. S. (2008). Longitudinal relations of self-efficacy to outcome expectations, interests, 
+and major choice goals in engineering students. Journal of Vocational Behavior, 73(2), 328–335. 
+Lounsbury, J. W., Steel, R. P., Gibson, L. W., & Drost, A. W. (2008). Personality traits and career satisfaction of human resource professionals. Human Resource 
+Development International, 11(4), 351–366. 
+Lucas, M., & Hunt, P. (2002). Career exploration of academically dismissed students: A developmental view. Journal of College Student Retention: Research, Theory & 
+Practice, 3(4), 319–331. 
+Makowski, D., Ben-Shachar, M. S., Chen, S. A., & Lüdecke, D. (2019). Indices of effect existence and significance in the Bayesian framework. Frontiers in Psychology, 10, 
+2767. 
+Makowski, D., Ben-Shachar, M. S., & Lüdecke, D. (2019). bayestestR: Describing effects and their uncertainty, existence and significance within the Bayesian 
+framework. Journal of Open Source Software, 4(40), 1541. https://doi.org/10.21105/joss.01541 
+Margolis, E. (2001). The hidden curriculum in higher education. Psychology Press.  
+Moreno-Bote, R., Ramírez-Ruiz, J., Drugowitsch, J., & Hayden, B. Y. (2020). Heuristics and optimal solutions to the breadth: Depth dilemma. Proceedings of the 
+National Academy of Sciences of the United States of America, 117(33), 19799–19808. https://doi.org/10.1073/PNAS.2004929117 
+Nedungadi, P. (1990). Recall and consumer consideration sets: Influencing choice without altering brand evaluations. Journal of Consumer Research, 17(3), 263–276. 
+Y. Chen and R.F. Kizilcec                                                                                                                                                                                            
+\nJournal of Vocational Behavior 153 (2024) 104026
+16
+Nguyen, T. T., Hui, P. M., Harper, F. M., Terveen, L., & Konstan, J. A. (2014). Exploring the filter bubble: The effect of using recommender systems on content 
+diversity. In Proceedings of the 23rd international conference on world wide web (pp. 677–686). 
+Ochs, L. A., & Roessler, R. T. (2004). Predictors of career exploration intentions: A social cognitive career theory perspective. Rehabilitation Counseling Bulletin, 47(4), 
+224–233. https://doi.org/10.1177/00343552040470040401 
+Oscarsson, H., & Rosema, M. (2019). Consideration set models of electoral choice: Theory, method, and application. Electoral Studies, 57, 256–262. 
+Pardos, Z. A., & Jiang, W. (2020). Designing for serendipity in a university course recommendation system. In Proceedings of the tenth international conference on 
+learning analytics & knowledge (pp. 350–359). 
+Parsons, F. (1909). Choosing a vocation. Brousson Press.  
+Phillips, S. D., & Jome, L. M. (2005). Vocational choices: What do we know? What do we need to know. In , 3. Handbook of vocational psychology: Theory, research, and 
+practice (pp. 127–153). 
+Praskova, A., Creed, P. A., & Hood, M. (2015). Career identity and the complex mediating relationships between career preparatory actions and career progress 
+markers. Journal of Vocational Behavior, 87, 145–153. 
+Pu, S., Yan, Y., & Zhang, L. (2021). Do peers affect Undergraduates’ decisions to switch majors? Educational Researcher, 50(8), 516–526. 
+Restubog, S. L. D., Florentino, A. R., & Garcia, P. R. J. M. (2010). The mediating roles of career self-efficacy and career decidedness in the relationship between 
+contextual support and persistence. Journal of Vocational Behavior, 77(2), 186–195. 
+Savickas, M. L. (2002). Career construction. Career Choice and Development, 149(205), 14–38. 
+Savickas, M. L. (2005). The theory and practice of career construction. Career Development and Counseling: Putting Theory and Research to Work, 1, 42–70. 
+Savickas, M. L. (2012). Life design: A paradigm for career intervention in the 21st century. Journal of Counseling & Development, 90(1), 13–19. 
+Schmillen, A. (2019). Vocational education, occupational choice and unemployment over the professional career. Empirical Economics, 57, 805–838. 
+Stankevich, A. (2017). Explaining the consumer decision-making process: Critical literature review. Journal of International Business Research and Marketing, 2(6). 
+Stevens, M., Harrison, M., Thompson, M., Lifschitz, A., & Chaturapruek, S. (2018). Choices, identities, paths: Understanding college students’ academic decisions (Available 
+at SSRN 3162429). 
+Stone-Romero, E. F., & Rosopa, P. J. (2011). Experimental tests of mediation models: Prospects, problems, and some solutions. Organizational Research Methods, 14(4), 
+631–646. 
+Stumpf, S. A., Colarelli, S. M., & Hartman, K. (1983). Development of the career exploration survey (CES). Journal of Vocational Behavior, 22(2), 191–226. 
+Super, D. E. (1955). Dimensions and measurement of vocational maturity. Teachers College Record, 57(3), 1–12. 
+Tam, K. Y., & Ho, S. Y. (2006). Understanding the impact of web personalization on user information processing and decision outcomes. MIS Quarterly, 865–890. 
+Thomson, S. (2005). Pathways from school to further education or work: Examining the consequences of year 12 course choices. 
+Tingley, D., Yamamoto, T., Hirose, K., Keele, L., & Imai, K. (2014). Mediation: R package for causal mediation analysis. 
+Wang, H., Wang, J., & Tang, Q. (2018). A review of application of affordance theory in information systems. Journal of Service Science and Management, 11(01), 56. 
+Wang, N., Luan, Y., Zhao, G., & Ma, R. (2023). The antecedents of career decision self-efficacy: A meta-analysis on 20 years of research. Career Development 
+International, 28(6/7), 633–648. 
+Xu, H. (2021). Career decision-making from a dual-process perspective: Looking back, looking forward. Journal of Vocational Behavior, 126, Article 103556. 
+Zikic, J., & Hall, D. T. (2009). Toward a more complex view of career exploration. The Career Development Quarterly, 58(2), 181–191. 
+Zikic, J., & Klehe, U.-C. (2006). Job loss as a blessing in disguise: The role of career exploration and career planning in predicting reemployment quality. Journal of 
+Vocational Behavior, 69(3), 391–409. 
+Zuiderveen Borgesius, F., Trilling, D., M¨oller, J., Bod´o, B., De Vreese, C. H., & Helberger, N. (2016). Should we worry about filter bubbles? Internet Policy Review. 
+Journal on Internet Regulation, 5(1). 
+Y. Chen and R.F. Kizilcec                                                                                                                                                                                            

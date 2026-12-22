@@ -1,0 +1,8 @@
+2024-Job Preferences and Outcomes for China's College Graduates这一篇可以参考研究变量和分析思路，辅助我们设计普遍性就业调查问卷
+2026-Artificial intelligence and career development_ Concerns and insights from first-generation college students这一篇研究的是AI时代下大学生的职业发展与就业担忧，因为是跟AI高度关联，可以参考它对相关影响因素的选取和量化方式
+2024-Showing authentic examples of academic and career trajectories to influence college students' career exploration这一个涉及干预实验，其实就是类似我们之前说的，给数字经济学域的学生观看视频然后做前后的问卷对比实验，思路非常接近，可以重点借鉴它的实验设计和数据分析方法。
+找的论文里，可以重点看一下这一篇：人工智能与职业需求——基于任务内容的替代、互补与创造效应分析_胡涟漪.pdf
+我发的前两篇，我觉得是比较好参照着他们的方法依葫芦画瓢的，比较容易参考复用。
+你们可以尝试着看一下论文，给出初始的研究问题、假设、变量设计
+2024-College students’ entrepreneurship policy, regional entrepreneurship spirit, and entrepreneurial decision-making因为那个子选题2跟政策相关，我还找了一篇政策关联的论文
+你们可以先很快地把这几篇论文过一下，然后选一篇地方法作为重点参考。
